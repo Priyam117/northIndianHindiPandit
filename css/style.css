@@ -1153,6 +1153,50 @@ button, input, select {
     .bottom-whatsapp {
         background: #18bd70;
     }
+
+    .services-grid {
+        grid-template-columns: 1fr; /* Ek line me sirf 1 card */
+        gap: 18px;
+    }
+
+    .service-card {
+        padding: 0; /* Image ko card ke edges tak laane ke liye */
+        overflow: hidden;
+        border-radius: 14px;
+    }
+
+    .service-image {
+        width: 100%;
+        height: 220px; /* Mobile par photo ki perfect height */
+        overflow: hidden;
+    }
+
+    .service-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Photo ko stretch hone se bachayega */
+        display: block;
+    }
+
+    .service-content {
+        padding: 16px;
+        text-align: left;
+    }
+
+    .service-content h3 {
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+
+    .service-content p {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .service-content span {
+        font-size: 13px;
+        font-weight: 700;
+    }
 }
 
 @media (max-width: 360px) {

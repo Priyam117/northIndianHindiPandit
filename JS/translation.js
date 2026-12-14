@@ -55,6 +55,10 @@ const translations = {
         serviceVastuDesc: "Vedic rituals for Vastu Shanti and purification.",
         serviceRudraDesc: "Traditional Lord Shiva Rudrabhishek rituals.",
         aboutBookingDescription: "Our aim is to make traditional puja services accessible with convenient booking and proper communication.",
+        panditsSubtitle: "Our pandit profiles will be updated with verified details.",
+        panditRoleNorth: "North Indian Hindi Pandit",
+        panditRoleVedic: "Vedic Puja Specialist",
+        panditRoleHindi: "Hindi Pandit",
     },
 
     hi: {
@@ -112,6 +116,10 @@ const translations = {
         serviceVastuDesc: "वास्तु शांति और शुद्धिकरण के लिए वैदिक अनुष्ठान।",
         serviceRudraDesc: "भगवान शिव का पारंपरिक रुद्राभिषेक।",
         aboutBookingDescription: "हमारा उद्देश्य आसान बुकिंग और सही संवाद के माध्यम से पारंपरिक पूजा सेवाएँ उपलब्ध कराना है।",
+        panditsSubtitle: "हमारे पंडित जी की प्रोफाइल सत्यापित जानकारी के साथ अपडेट की जाएगी।",
+        panditRoleNorth: "उत्तर भारतीय हिंदी पंडित",
+        panditRoleVedic: "वैदिक पूजा विशेषज्ञ",
+        panditRoleHindi: "हिंदी पंडित",
     },
 
     te: {
@@ -169,6 +177,10 @@ const translations = {
         serviceVastuDesc: "వాస్తు శాంతి మరియు శుద్ధి కోసం వేద ఆచారాలు.",
         serviceRudraDesc: "పరమశివునికి సంప్రదాయ రుద్రాభిషేక ఆచారాలు.",
         aboutBookingDescription: "సులభమైన బుకింగ్ మరియు సరైన సమాచారంతో సంప్రదాయ పూజా సేవలను అందుబాటులోకి తీసుకురావడం మా లక్ష్యం.",
+        panditsSubtitle: "మా పండితుల వివరాలు ధృవీకరించిన సమాచారంతో అప్‌డేట్ చేయబడతాయి.",
+        panditRoleNorth: "ఉత్తర భారతీయ హిందీ పండిట్",
+        panditRoleVedic: "వేద పూజా నిపుణుడు",
+        panditRoleHindi: "హిందీ పండిట్",
     },
 
     bn: {
@@ -226,6 +238,10 @@ const translations = {
         serviceVastuDesc: "বাস্তু শান্তি ও শুদ্ধিকরণের জন্য বৈদিক আচার।",
         serviceRudraDesc: "ভগবান শিবের ঐতিহ্যবাহী রুদ্রাভিষেক আচার।",
         aboutBookingDescription: "সহজ বুকিং এবং সঠিক যোগাযোগের মাধ্যমে ঐতিহ্যবাহী পূজা পরিষেবা সহজলভ্য করাই আমাদের লক্ষ্য।",
+        panditsSubtitle: "আমাদের পণ্ডিতদের প্রোফাইল যাচাই করা তথ্যসহ আপডেট করা হবে।",
+        panditRoleNorth: "উত্তর ভারতীয় হিন্দি পণ্ডিত",
+        panditRoleVedic: "বৈদিক পূজা বিশেষজ্ঞ",
+        panditRoleHindi: "হিন্দি পণ্ডিত",
     }
 };
 
