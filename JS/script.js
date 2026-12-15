@@ -103,6 +103,28 @@ bookingForm.addEventListener("submit", function (event) {
 });
 
 
+// FAQ ACCORDION
+document.querySelectorAll(".faq-question").forEach(button => {
+    button.addEventListener("click", function () {
+        const currentItem = this.closest(".faq-item");
+        const isActive = currentItem.classList.contains("active");
+
+        // Close all FAQ items
+        document.querySelectorAll(".faq-item").forEach(item => {
+            item.classList.remove("active");
+            item.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+        });
+
+        // Open clicked item if it was closed
+        if (!isActive) {
+            currentItem.classList.add("active");
+            this.setAttribute("aria-expanded", "true");
+        }
+    });
+});
+
+
+
 // ===============================
 // FOOTER YEAR
 // ===============================

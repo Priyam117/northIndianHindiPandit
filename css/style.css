@@ -351,8 +351,19 @@ button, input, select {
     margin-top: 25px;
 }
 
-.primary-btn, .secondary-btn, .whatsapp-btn {
+.primary-btn, .secondary-btn {
     display: inline-block;
+    border-radius: 9px;
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+}
+
+.whatsapp-b-btn{
+    display: inline-block;
+    background-color: #18bd70;
+    color: white;
     border-radius: 9px;
     padding: 14px 20px;
     font-weight: 700;
@@ -721,6 +732,101 @@ button, input, select {
     font-weight: 700;
 }
 
+/* FAQ SECTION */
+.faq-section {
+    background: #fff;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: 35px auto 0;
+}
+
+.faq-item {
+    background: #fff;
+    border: 1px solid #eadde0;
+    border-radius: 12px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-item.active {
+    border-color: #541728;
+    box-shadow: 0 5px 18px rgba(84, 23, 40, 0.10);
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    color: #292329;
+    font: inherit;
+}
+
+.faq-number {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5edf0;
+    color: #541728;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.faq-question-text {
+    flex: 1;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.faq-arrow {
+    font-size: 25px;
+    color: #541728;
+    transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-number {
+    background: #541728;
+    color: #fff;
+}
+
+.faq-item.active .faq-question-text {
+    color: #541728;
+}
+
+.faq-item.active .faq-arrow {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 22px 20px 82px;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-answer p {
+    margin: 0;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
 /* REVIEWS */
 
 .review-placeholder {
@@ -770,10 +876,89 @@ button, input, select {
     margin-bottom: 23px;
 }
 
-.contact-buttons {
+/* .contact-buttons {
     display: flex;
     justify-content: center;
     gap: 12px;
+} */
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    max-width: 320px;
+    margin: 0 auto 28px;
+}
+
+.contact-btn {
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 800;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn-call-white {
+    background: #ffffff;
+    color: #541728;
+    width: auto;
+    min-width: 210px;
+    padding: 15px 28px;
+}
+
+.btn-wa-green {
+    background: #22c55e;
+    color: #ffffff;
+}
+
+.btn-book-orange {
+    background: linear-gradient(90deg, #d8a24a, #ff7300);
+    color: #1a0c0e;
+}
+
+/* Social Icons Row */
+.contact-social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.social-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.35);
+    background: rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+}
+
+.social-circle svg {
+    width: 22px;
+    height: 22px;
+}
+
+.social-circle:hover {
+    background: #ffffff;
+    color: #541728;
+    border-color: #ffffff;
+    transform: translateY(-3px);
 }
 
 .whatsapp-btn {
@@ -931,15 +1116,32 @@ button, input, select {
         line-height: 1.7;
     }
 
-    .hero-buttons {
-        justify-content: center;
-        gap: 8px;
+   .hero-buttons {
+        flex-direction: column;
+        gap: 12px;
         margin-top: 18px;
+        width: 100%;
     }
 
     .hero-buttons a {
-        padding: 12px 14px;
-        font-size: 12px;
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 15px;
+        border-radius: 12px;
+        display: block;
+    }
+
+    .hero-buttons .primary-btn {
+        background: linear-gradient(90deg, #d66f06, #b54f00);
+        color: #ffffff;
+        box-shadow: 0 4px 12px rgba(181, 79, 0, 0.25);
+    }
+
+    .hero-buttons .secondary-btn {
+        background: linear-gradient(90deg, #610a22, #470618);
+        color: #ffffff;
+        border: none;
+        box-shadow: 0 4px 12px rgba(71, 6, 24, 0.25);
     }
 
     .hero-features {
@@ -1095,10 +1297,24 @@ button, input, select {
         font-size: 25px;
     }
 
-    .contact-buttons {
+    /* .contact-buttons {
         flex-direction: column;
         max-width: 280px;
         margin: auto;
+    } */
+
+    .contact-buttons {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .contact-social-icons {
+        gap: 14px;
+    }
+
+    .social-circle {
+        width: 46px;
+        height: 46px;
     }
 
     .footer-grid {
@@ -1196,6 +1412,40 @@ button, input, select {
     .service-content span {
         font-size: 13px;
         font-weight: 700;
+    }
+}
+
+@media (max-width: 600px) {
+    .faq-container {
+        margin-top: 25px;
+    }
+
+    .faq-question {
+        gap: 12px;
+        padding: 15px 13px;
+    }
+
+    .faq-number {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 12px;
+    }
+
+    .faq-question-text {
+        font-size: 14px;
+    }
+
+    .faq-arrow {
+        font-size: 22px;
+    }
+
+    .faq-answer {
+        padding: 0 14px 16px 61px;
+    }
+
+    .faq-answer p {
+        font-size: 14px;
     }
 }
 

@@ -59,6 +59,39 @@ const translations = {
         panditRoleNorth: "North Indian Hindi Pandit",
         panditRoleVedic: "Vedic Puja Specialist",
         panditRoleHindi: "Hindi Pandit",
+        coverageHeading: "Pandit Ji Services Near You",
+        coverageDescription: "We aim to provide puja services across Hyderabad and nearby locations.",
+        contactHeading: "Need a Hindi Pandit for Puja?",
+        contactDescription: "Contact us to discuss your puja requirements and booking.",
+        footerDescription: "North Indian Hindi Pandit services for traditional Hindu puja and Vedic ceremonies in Hyderabad and Secunderabad.",
+        footerAbout: "About Us",
+        footerServices: "Our Services",
+        footerPandits: "Our Pandits",
+        footerCoverage: "Coverage Areas",
+        bookPuja: "Book Puja",
+
+        faqEyebrow: "HELP & INFORMATION",
+        faqTitle: "Frequently Asked Questions",
+        faqSubtitle: "Find answers to common questions about our puja services.",
+
+        faqQ1: "How can I book a North Indian Hindi Pandit Ji, and how soon is it confirmed?",
+        faqA1: "Booking is quick and seamless. Simply submit our online inquiry form or call/WhatsApp us directly at +91 9713486455. Our senior coordinator contacts you within 15 minutes to understand your specific puja vidhi, check the auspicious shubh muhurat, and assign an experienced Vedic Acharya for your date.",
+
+        faqQ2: "Do your puja packages include 100% pure Vedic Samagri?",
+        faqA2: "Yes, absolutely. All our comprehensive puja packages include pure hawan samidha, pure Desi cow ghee, sacred Gangajal, authentic rolis, fresh flowers, mango leaves, betel nuts, coconuts, and sacred vidhi essentials. You do not need to spend time searching or shopping in markets.",
+
+        faqQ3: "Do your Pandits perform rituals in regional dialects & traditions (Bhojpuri, Maithili, Banaras, Awadhi, Marathi)?",
+        faqA3: "Yes, 100%. Our verified Acharyas originate from Varanasi (Kashi), Ayodhya, Uttar Pradesh, and Bihar. In addition to authentic Sanskrit Vedic chanting, they are fluent in Hindi, Bhojpuri, Maithili, Awadhi, and Marwari customs, ensuring your family and elders feel spiritually connected at home.",
+
+        faqQ4: "Will Pandit Ji help us calculate and find the best Shubh Muhurat?",
+        faqA4: "Certainly! When you share your details, our senior Acharya checks the authentic Hindu Panchang, your family rashi, nakshatra, and gotra to calculate the most auspicious tithi and lagna for Grihapravesh, Vivah, Hawan, or any ceremony — completely free of charge.",
+
+        faqQ5: "What are the dakshina charges? Are there any hidden fees?",
+        faqA5: "Our dakshina and puja packages are completely transparent, fair, and confirmed upfront before the ceremony begins. There are zero hidden costs, unexpected travel fees, or awkward last-minute negotiations on your sacred day.",
+
+        faqQ6: "Can I book a Bihar / Bihari Pandit in Hyderabad or near me?",
+        faqA6: "Yes, absolutely! We have verified senior Bihari Pandits and Acharyas stationed across Hyderabad (Gachibowli, Kukatpally, Madhapur, Kondapur, Secunderabad). They are well-versed in authentic Bihar traditions, Bhojpuri and Maithili rituals for Shri Satyanarayan Katha, Grihapravesh, Vivah, Rudrabhishek, and Chhath Vrat with pure samagri."
+
     },
 
     hi: {
@@ -120,6 +153,40 @@ const translations = {
         panditRoleNorth: "उत्तर भारतीय हिंदी पंडित",
         panditRoleVedic: "वैदिक पूजा विशेषज्ञ",
         panditRoleHindi: "हिंदी पंडित",
+        coverageHeading: "आपके आस-पास पंडित जी की सेवाएँ",
+        coverageDescription: "हम हैदराबाद और आसपास के क्षेत्रों में पूजा सेवाएँ उपलब्ध कराने का प्रयास करते हैं।",
+
+        contactHeading: "पूजा के लिए हिंदी पंडित चाहिए?",
+        contactDescription: "अपनी पूजा और बुकिंग से जुड़ी जानकारी के लिए हमसे संपर्क करें।",
+        footerDescription: "हैदराबाद और सिकंदराबाद में पारंपरिक हिंदू पूजा और वैदिक अनुष्ठानों के लिए उत्तर भारतीय हिंदी पंडित सेवाएँ।",
+        footerAbout: "हमारे बारे में",
+        footerServices: "हमारी सेवाएँ",
+        footerPandits: "हमारे पंडित जी",
+        footerCoverage: "सेवा क्षेत्र",
+        bookPuja: "पूजा बुक करें",
+
+        faqEyebrow: "सहायता और जानकारी",
+        faqTitle: "अक्सर पूछे जाने वाले प्रश्न",
+        faqSubtitle: "हमारी पूजा सेवाओं से जुड़े सामान्य सवालों के जवाब जानें।",
+
+        faqQ1: "मैं उत्तर भारतीय हिंदी पंडित जी को कैसे बुक कर सकता हूँ और बुकिंग की पुष्टि कितनी जल्दी होगी?",
+        faqA1: "बुकिंग करना आसान है। हमारा ऑनलाइन पूछताछ फॉर्म भरें या सीधे +91 91830 89880 पर कॉल या WhatsApp करें। हमारे वरिष्ठ कोऑर्डिनेटर 15 मिनट के भीतर आपसे संपर्क करते हैं, आपकी पूजा विधि समझते हैं, शुभ मुहूर्त देखते हैं और आपकी तारीख के लिए अनुभवी वैदिक आचार्य नियुक्त करते हैं।",
+
+        faqQ2: "क्या आपके पूजा पैकेज में 100% शुद्ध वैदिक सामग्री शामिल होती है?",
+        faqA2: "जी हाँ। हमारे पूजा पैकेज में शुद्ध हवन समिधा, देसी गाय का घी, पवित्र गंगाजल, रोली, ताजे फूल, आम के पत्ते, सुपारी, नारियल और पूजा की आवश्यक सामग्री शामिल होती है। आपको बाजार में सामग्री ढूँढने या खरीदने की जरूरत नहीं होती।",
+
+        faqQ3: "क्या आपके पंडित क्षेत्रीय बोलियों और परंपराओं (भोजपुरी, मैथिली, बनारसी, अवधी, मराठी) के अनुसार पूजा करते हैं?",
+        faqA3: "जी हाँ। हमारे सत्यापित आचार्य वाराणसी (काशी), अयोध्या, उत्तर प्रदेश और बिहार से हैं। वे शुद्ध संस्कृत वैदिक मंत्रोच्चार के साथ हिंदी, भोजपुरी, मैथिली, अवधी और मारवाड़ी परंपराओं से परिचित हैं, ताकि आपके परिवार और बुजुर्ग पूजा से आत्मिक जुड़ाव महसूस कर सकें।",
+
+        faqQ4: "क्या पंडित जी शुभ मुहूर्त निकालने में हमारी मदद करेंगे?",
+        faqA4: "बिल्कुल! आपकी जानकारी मिलने पर हमारे वरिष्ठ आचार्य प्रामाणिक हिंदू पंचांग, परिवार की राशि, नक्षत्र और गोत्र देखकर गृहप्रवेश, विवाह, हवन या अन्य समारोह के लिए शुभ तिथि और लग्न निकालते हैं। यह सेवा पूरी तरह निःशुल्क है।",
+
+        faqQ5: "दक्षिणा कितनी होती है? क्या कोई छिपा हुआ शुल्क भी है?",
+        faqA5: "हमारी दक्षिणा और पूजा पैकेज की कीमतें पारदर्शी और उचित होती हैं। समारोह शुरू होने से पहले ही सभी शुल्क बता दिए जाते हैं। कोई छिपा हुआ खर्च, अचानक यात्रा शुल्क या अंतिम समय में अतिरिक्त मांग नहीं होती।",
+
+        faqQ6: "क्या मैं हैदराबाद या अपने आसपास बिहार के पंडित जी को बुक कर सकता हूँ?",
+        faqA6: "जी हाँ! हमारे अनुभवी बिहारी पंडित और आचार्य हैदराबाद के गाचीबौली, कुकटपल्ली, माधापुर, कोंडापुर और सिकंदराबाद सहित विभिन्न क्षेत्रों में उपलब्ध हैं। वे बिहार की परंपराओं, भोजपुरी और मैथिली रीति-रिवाजों के अनुसार श्री सत्यनारायण कथा, गृहप्रवेश, विवाह, रुद्राभिषेक और छठ व्रत की पूजा कराते हैं।"
+
     },
 
     te: {
@@ -181,6 +248,40 @@ const translations = {
         panditRoleNorth: "ఉత్తర భారతీయ హిందీ పండిట్",
         panditRoleVedic: "వేద పూజా నిపుణుడు",
         panditRoleHindi: "హిందీ పండిట్",
+        coverageHeading: "మీకు సమీపంలో పండిట్ సేవలు",
+        coverageDescription: "హైదరాబాద్ మరియు సమీప ప్రాంతాల్లో పూజా సేవలను అందించడానికి మేము కృషి చేస్తున్నాము.",
+
+        contactHeading: "పూజ కోసం హిందీ పండిట్ కావాలా?",
+        contactDescription: "మీ పూజ అవసరాలు మరియు బుకింగ్ గురించి చర్చించడానికి మమ్మల్ని సంప్రదించండి.",
+        footerDescription: "హైదరాబాద్ మరియు సికింద్రాబాద్‌లో సంప్రదాయ హిందూ పూజలు మరియు వేద కార్యక్రమాల కోసం ఉత్తర భారతీయ హిందీ పండిట్ సేవలు.",
+        footerAbout: "మా గురించి",
+        footerServices: "మా సేవలు",
+        footerPandits: "మా పండితులు",
+        footerCoverage: "సేవా ప్రాంతాలు",
+        bookPuja: "పూజ బుక్ చేయండి",
+
+        faqEyebrow: "సహాయం మరియు సమాచారం",
+        faqTitle: "తరచుగా అడిగే ప్రశ్నలు",
+        faqSubtitle: "మా పూజా సేవలకు సంబంధించిన సాధారణ ప్రశ్నలకు సమాధానాలు తెలుసుకోండి.",
+
+        faqQ1: "ఉత్తర భారతీయ హిందీ పండిట్ జీని ఎలా బుక్ చేసుకోవాలి? బుకింగ్ ఎంత త్వరగా నిర్ధారించబడుతుంది?",
+        faqA1: "బుకింగ్ చేయడం చాలా సులభం. మా ఆన్‌లైన్ విచారణ ఫారమ్‌ను పంపండి లేదా +91 91830 89880 నంబర్‌కు కాల్ చేయండి లేదా WhatsApp చేయండి. మా సీనియర్ కోఆర్డినేటర్ 15 నిమిషాల్లో మిమ్మల్ని సంప్రదించి, మీ పూజా విధానాన్ని తెలుసుకుని, శుభ ముహూర్తాన్ని పరిశీలించి, మీ తేదీకి అనుభవజ్ఞుడైన వైదిక ఆచార్యుడిని కేటాయిస్తారు.",
+
+        faqQ2: "మీ పూజా ప్యాకేజీలలో 100% స్వచ్ఛమైన వైదిక పూజా సామగ్రి ఉంటుందా?",
+        faqA2: "అవును. మా పూజా ప్యాకేజీలలో స్వచ్ఛమైన హవన సమిధలు, దేశీ ఆవు నెయ్యి, పవిత్ర గంగాజలం, రోలీ, తాజా పూలు, మామిడి ఆకులు, వక్కలు, కొబ్బరికాయలు మరియు పూజకు అవసరమైన ఇతర సామగ్రి ఉంటాయి. మీరు మార్కెట్‌లో వెతికి కొనాల్సిన అవసరం లేదు.",
+
+        faqQ3: "మీ పండితులు భోజ్‌పురి, మైథిలీ, బనారసీ, అవధీ, మరాఠీ వంటి ప్రాంతీయ భాషలు మరియు సంప్రదాయాల ప్రకారం పూజలు చేస్తారా?",
+        faqA3: "అవును. మా ధృవీకరించబడిన ఆచార్యులు వారణాసి (కాశీ), అయోధ్య, ఉత్తరప్రదేశ్ మరియు బీహార్ ప్రాంతాలకు చెందినవారు. వారు సంస్కృత వైదిక మంత్రోచ్చారణతో పాటు హిందీ, భోజ్‌పురి, మైథిలీ, అవధీ మరియు మార్వాడీ సంప్రదాయాలను కూడా పాటిస్తారు.",
+
+        faqQ4: "శుభ ముహూర్తాన్ని నిర్ణయించడంలో పండిట్ జీ మాకు సహాయం చేస్తారా?",
+        faqA4: "తప్పకుండా! మీరు వివరాలు అందించిన తర్వాత, మా సీనియర్ ఆచార్యులు హిందూ పంచాంగం, కుటుంబ రాశి, నక్షత్రం మరియు గోత్రాన్ని పరిశీలించి గృహప్రవేశం, వివాహం, హవనం లేదా ఇతర కార్యక్రమాలకు అనుకూలమైన తిథి మరియు లగ్నాన్ని నిర్ణయిస్తారు. ఈ సేవ పూర్తిగా ఉచితం.",
+
+        faqQ5: "దక్షిణా ఎంత ఉంటుంది? ఏమైనా అదనపు లేదా దాచిన ఛార్జీలు ఉంటాయా?",
+        faqA5: "మా దక్షిణా మరియు పూజా ప్యాకేజీల ధరలు పారదర్శకంగా, న్యాయంగా ఉంటాయి. కార్యక్రమం ప్రారంభమయ్యే ముందే అన్ని ఛార్జీలు తెలియజేస్తాము. ఎలాంటి దాచిన ఖర్చులు లేదా చివరి నిమిషంలో అదనపు ఛార్జీలు ఉండవు.",
+
+        faqQ6: "హైదరాబాద్‌లో లేదా నా సమీపంలో బీహార్‌కు చెందిన పండిట్‌ను బుక్ చేసుకోవచ్చా?",
+        faqA6: "అవును! గచ్చిబౌలి, కూకట్‌పల్లి, మాదాపూర్, కొండాపూర్ మరియు సికింద్రాబాద్ వంటి హైదరాబాద్ ప్రాంతాల్లో అనుభవజ్ఞులైన బీహారీ పండితులు మరియు ఆచార్యులు అందుబాటులో ఉన్నారు. వారు శ్రీ సత్యనారాయణ కథ, గృహప్రవేశం, వివాహం, రుద్రాభిషేకం మరియు ఛఠ్ వ్రతం వంటి పూజలను బీహార్ సంప్రదాయాల ప్రకారం నిర్వహిస్తారు."
+
     },
 
     bn: {
@@ -242,6 +343,40 @@ const translations = {
         panditRoleNorth: "উত্তর ভারতীয় হিন্দি পণ্ডিত",
         panditRoleVedic: "বৈদিক পূজা বিশেষজ্ঞ",
         panditRoleHindi: "হিন্দি পণ্ডিত",
+        coverageHeading: "আপনার কাছাকাছি পণ্ডিত পরিষেবা",
+        coverageDescription: "হায়দ্রাবাদ এবং আশেপাশের এলাকায় পূজা পরিষেবা দেওয়ার চেষ্টা করি।",
+
+        contactHeading: "পূজার জন্য হিন্দি পণ্ডিত প্রয়োজন?",
+        contactDescription: "আপনার পূজার প্রয়োজন ও বুকিং সম্পর্কে আলোচনা করতে আমাদের সঙ্গে যোগাযোগ করুন।",
+        footerDescription: "হায়দ্রাবাদ এবং সেকেন্দ্রাবাদে ঐতিহ্যবাহী হিন্দু পূজা ও বৈদিক অনুষ্ঠানের জন্য উত্তর ভারতীয় হিন্দি পণ্ডিত পরিষেবা।",
+        footerAbout: "আমাদের সম্পর্কে",
+        footerServices: "আমাদের পরিষেবা",
+        footerPandits: "আমাদের পণ্ডিত",
+        footerCoverage: "পরিষেবা এলাকা",
+        bookPuja: "পূজা বুক করুন",
+
+        faqEyebrow: "সহায়তা ও তথ্য",
+        faqTitle: "সাধারণ জিজ্ঞাসিত প্রশ্ন",
+        faqSubtitle: "আমাদের পূজা পরিষেবা সম্পর্কে সাধারণ প্রশ্নগুলির উত্তর জানুন।",
+
+        faqQ1: "আমি কীভাবে উত্তর ভারতীয় হিন্দি পণ্ডিত জিকে বুক করব এবং কত তাড়াতাড়ি বুকিং নিশ্চিত হবে?",
+        faqA1: "বুকিং করা খুবই সহজ। আমাদের অনলাইন অনুসন্ধান ফর্ম জমা দিন অথবা সরাসরি +91 91830 89880 নম্বরে কল বা WhatsApp করুন। আমাদের সিনিয়র কো-অর্ডিনেটর ১৫ মিনিটের মধ্যে আপনার সঙ্গে যোগাযোগ করবেন, আপনার পূজার বিধি বুঝবেন, শুভ মুহূর্ত যাচাই করবেন এবং নির্দিষ্ট তারিখের জন্য অভিজ্ঞ বৈদিক আচার্য নিয়োগ করবেন।",
+
+        faqQ2: "আপনাদের পূজার প্যাকেজে কি ১০০% বিশুদ্ধ বৈদিক পূজার সামগ্রী অন্তর্ভুক্ত থাকে?",
+        faqA2: "হ্যাঁ। আমাদের পূজার প্যাকেজে বিশুদ্ধ হवन সমিধা, দেশি গরুর ঘি, পবিত্র গঙ্গাজল, রোলি, তাজা ফুল, আমপাতা, সুপারি, নারকেল এবং পূজার প্রয়োজনীয় সামগ্রী অন্তর্ভুক্ত থাকে। আপনাকে বাজারে গিয়ে এসব সামগ্রী খুঁজে কিনতে হবে না।",
+
+        faqQ3: "আপনাদের পণ্ডিতরা কি ভোজপুরি, মৈথিলী, বেনারসি, অবধি ও মারাঠি আঞ্চলিক ভাষা এবং ঐতিহ্য অনুযায়ী পূজা করেন?",
+        faqA3: "হ্যাঁ। আমাদের যাচাইকৃত আচার্যরা বারাণসী (কাশী), অযোধ্যা, উত্তরপ্রদেশ এবং বিহারের বাসিন্দা। তাঁরা শুদ্ধ সংস্কৃত বৈদিক মন্ত্রোচ্চারণের পাশাপাশি হিন্দি, ভোজপুরি, মৈথিলী, অবধি এবং মারওয়ারি রীতিনীতি সম্পর্কে দক্ষ।",
+
+        faqQ4: "শুভ মুহূর্ত নির্ধারণ করতে পণ্ডিত জি কি আমাদের সাহায্য করবেন?",
+        faqA4: "অবশ্যই! আপনার তথ্য পাওয়ার পর আমাদের সিনিয়র আচার্য হিন্দু পঞ্জিকা, পরিবারের রাশি, নক্ষত্র এবং গোত্র পরীক্ষা করে গৃহপ্রবেশ, বিবাহ, হवन বা অন্য অনুষ্ঠানের জন্য শুভ তিথি ও লগ্ন নির্ধারণ করবেন। এই পরিষেবা সম্পূর্ণ বিনামূল্যে।",
+
+        faqQ5: "দক্ষিণার খরচ কত? কোনো গোপন অতিরিক্ত চার্জ আছে কি?",
+        faqA5: "আমাদের দক্ষিণা এবং পূজার প্যাকেজের মূল্য স্বচ্ছ ও ন্যায্য। অনুষ্ঠান শুরু হওয়ার আগেই সমস্ত খরচ জানিয়ে দেওয়া হয়। কোনো গোপন খরচ, অপ্রত্যাশিত যাতায়াতের চার্জ বা শেষ মুহূর্তের অতিরিক্ত দাবি নেই।",
+
+        faqQ6: "আমি কি হায়দরাবাদে বা আমার কাছাকাছি বিহারের পণ্ডিত বুক করতে পারি?",
+        faqA6: "হ্যাঁ! হায়দরাবাদের গাচিবৌলি, কুকাটপল্লি, মাধাপুর, কোন্ডাপুর এবং সেকেন্দ্রাবাদসহ বিভিন্ন এলাকায় অভিজ্ঞ বিহারি পণ্ডিত ও আচার্যরা উপলব্ধ রয়েছেন। তাঁরা বিহারের ঐতিহ্য, ভোজপুরি ও মৈথিলী রীতি অনুযায়ী শ্রী সত্যনারায়ণ কথা, গৃহপ্রবেশ, বিবাহ, রুদ্রাভিষেক এবং ছট ব্রত সম্পন্ন করেন।"
+
     }
 };
 
