@@ -78,6 +78,9 @@ const translations = {
         serviceHavanTitle: "Havan",
         serviceHavanDesc: "Traditional havan and Vedic fire ceremonies for peace, prosperity and purification.",
 
+        serviceNamkaranTitle: "Namkaran Sanskar",
+        serviceNamkaranDesc: "Traditional Vedic naming ceremony to give your newborn baby a meaningful name and seek divine blessings.",
+
         serviceOfficePujaTitle: "Office & Business Inauguration Puja",
         serviceOfficePujaDesc: "Perform Vedic puja for the auspicious beginning of a new office or business.",
 
@@ -85,8 +88,23 @@ const translations = {
         faqTitle: "Frequently Asked Questions",
         faqSubtitle: "Find answers to common questions about our puja services.",
 
+        selectPujaPlaceholder: "Choose a Vedic Puja...",
+
+        pujaGriha: "Griha Pravesh Puja",
+        pujaSatyanarayan: "Satyanarayan Katha",
+        pujaVastu: "Vastu Shanti Puja",
+        pujaRudrabhishek: "Maha Rudrabhishek",
+        pujaShiv: "Shiv Puja",
+        pujaVivah: "Vivah Sanskar",
+        pujaHavan: "Havan / Hawan",
+        pujaMrityunjaya: "Maha Mrityunjaya Jap",
+        pujaGanesh: "Shri Ganesha Puja",
+        pujaOffice: "Office & Business Inauguration Puja",
+        pujaNamkaran: "Namkaran Sanskar",
+        pujaOther: "Other Puja",
+
         faqQ1: "How can I book a North Indian Hindi Pandit Ji, and how soon is it confirmed?",
-        faqA1: "Booking is quick and seamless. Simply submit our online inquiry form or call/WhatsApp us directly at +91 9713486455. Our senior coordinator contacts you within 15 minutes to understand your specific puja vidhi, check the auspicious shubh muhurat, and assign an experienced Vedic Acharya for your date.",
+        faqA1: "Booking is quick and seamless. Simply submit our online inquiry form or call/WhatsApp us directly at +91 97134 86455. Our senior coordinator contacts you within 15 minutes to understand your specific puja vidhi, check the auspicious shubh muhurat, and assign an experienced Vedic Acharya for your date.",
 
         faqQ2: "Do your puja packages include 100% pure Vedic Samagri?",
         faqA2: "Yes, absolutely. All our comprehensive puja packages include pure hawan samidha, pure Desi cow ghee, sacred Gangajal, authentic rolis, fresh flowers, mango leaves, betel nuts, coconuts, and sacred vidhi essentials. You do not need to spend time searching or shopping in markets.",
@@ -187,12 +205,30 @@ const translations = {
         serviceOfficePujaTitle: "ऑफिस एवं व्यापार उद्घाटन पूजा",
         serviceOfficePujaDesc: "नए ऑफिस या व्यवसाय की शुभ शुरुआत के लिए वैदिक पूजा।",
 
+        serviceNamkaranTitle: "नामकरण संस्कार",
+        serviceNamkaranDesc: "नवजात शिशु का शुभ नाम रखने और ईश्वर का आशीर्वाद प्राप्त करने के लिए पारंपरिक वैदिक नामकरण संस्कार।",
+
+        selectPujaPlaceholder: "वैदिक पूजा चुनें...",
+
+        pujaGriha: "गृह प्रवेश पूजा",
+        pujaSatyanarayan: "सत्यनारायण कथा",
+        pujaVastu: "वास्तु शांति पूजा",
+        pujaRudrabhishek: "महा रुद्राभिषेक",
+        pujaShiv: "शिव पूजा",
+        pujaVivah: "विवाह संस्कार",
+        pujaHavan: "हवन",
+        pujaMrityunjaya: "महामृत्युंजय जाप",
+        pujaGanesh: "श्री गणेश पूजा",
+        pujaOffice: "ऑफिस एवं व्यापार उद्घाटन पूजा",
+        pujaNamkaran: "नामकरण संस्कार",
+        pujaOther: "अन्य पूजा",
+
         faqEyebrow: "सहायता और जानकारी",
         faqTitle: "अक्सर पूछे जाने वाले प्रश्न",
         faqSubtitle: "हमारी पूजा सेवाओं से जुड़े सामान्य सवालों के जवाब जानें।",
 
         faqQ1: "मैं उत्तर भारतीय हिंदी पंडित जी को कैसे बुक कर सकता हूँ और बुकिंग की पुष्टि कितनी जल्दी होगी?",
-        faqA1: "बुकिंग करना आसान है। हमारा ऑनलाइन पूछताछ फॉर्म भरें या सीधे +91 91830 89880 पर कॉल या WhatsApp करें। हमारे वरिष्ठ कोऑर्डिनेटर 15 मिनट के भीतर आपसे संपर्क करते हैं, आपकी पूजा विधि समझते हैं, शुभ मुहूर्त देखते हैं और आपकी तारीख के लिए अनुभवी वैदिक आचार्य नियुक्त करते हैं।",
+        faqA1: "बुकिंग करना आसान है। हमारा ऑनलाइन पूछताछ फॉर्म भरें या सीधे +91 97134 86455 पर कॉल या WhatsApp करें। हमारे वरिष्ठ कोऑर्डिनेटर 15 मिनट के भीतर आपसे संपर्क करते हैं, आपकी पूजा विधि समझते हैं, शुभ मुहूर्त देखते हैं और आपकी तारीख के लिए अनुभवी वैदिक आचार्य नियुक्त करते हैं।",
 
         faqQ2: "क्या आपके पूजा पैकेज में 100% शुद्ध वैदिक सामग्री शामिल होती है?",
         faqA2: "जी हाँ। हमारे पूजा पैकेज में शुद्ध हवन समिधा, देसी गाय का घी, पवित्र गंगाजल, रोली, ताजे फूल, आम के पत्ते, सुपारी, नारियल और पूजा की आवश्यक सामग्री शामिल होती है। आपको बाजार में सामग्री ढूँढने या खरीदने की जरूरत नहीं होती।",
@@ -284,6 +320,24 @@ const translations = {
         coverageHeading: "మీకు సమీపంలో పండిట్ సేవలు",
         coverageDescription: "హైదరాబాద్ మరియు సమీప ప్రాంతాల్లో పూజా సేవలను అందించడానికి మేము కృషి చేస్తున్నాము.",
 
+        serviceNamkaranTitle: "నామకరణ సంస్కారం",
+        serviceNamkaranDesc: "నవజాత శిశువుకు శుభప్రదమైన పేరు పెట్టి దైవ ఆశీర్వాదాలు పొందేందుకు నిర్వహించే సంప్రదాయ వైదిక నామకరణ వేడుక.",
+
+        selectPujaPlaceholder: "వైదిక పూజను ఎంచుకోండి...",
+
+        pujaGriha: "గృహ ప్రవేశ పూజ",
+        pujaSatyanarayan: "సత్యనారాయణ కథ",
+        pujaVastu: "వాస్తు శాంతి పూజ",
+        pujaRudrabhishek: "మహా రుద్రాభిషేకం",
+        pujaShiv: "శివ పూజ",
+        pujaVivah: "వివాహ సంస్కారం",
+        pujaHavan: "హవనం",
+        pujaMrityunjaya: "మహా మృత్యుంజయ జపం",
+        pujaGanesh: "శ్రీ గణేశ పూజ",
+        pujaOffice: "కార్యాలయం & వ్యాపార ప్రారంభ పూజ",
+        pujaNamkaran: "నామకరణ సంస్కారం",
+        pujaOther: "ఇతర పూజ",
+
         contactHeading: "పూజ కోసం హిందీ పండిట్ కావాలా?",
         contactDescription: "మీ పూజ అవసరాలు మరియు బుకింగ్ గురించి చర్చించడానికి మమ్మల్ని సంప్రదించండి.",
         footerDescription: "హైదరాబాద్ మరియు సికింద్రాబాద్‌లో సంప్రదాయ హిందూ పూజలు మరియు వేద కార్యక్రమాల కోసం ఉత్తర భారతీయ హిందీ పండిట్ సేవలు.",
@@ -298,7 +352,7 @@ const translations = {
         faqSubtitle: "మా పూజా సేవలకు సంబంధించిన సాధారణ ప్రశ్నలకు సమాధానాలు తెలుసుకోండి.",
 
         faqQ1: "ఉత్తర భారతీయ హిందీ పండిట్ జీని ఎలా బుక్ చేసుకోవాలి? బుకింగ్ ఎంత త్వరగా నిర్ధారించబడుతుంది?",
-        faqA1: "బుకింగ్ చేయడం చాలా సులభం. మా ఆన్‌లైన్ విచారణ ఫారమ్‌ను పంపండి లేదా +91 91830 89880 నంబర్‌కు కాల్ చేయండి లేదా WhatsApp చేయండి. మా సీనియర్ కోఆర్డినేటర్ 15 నిమిషాల్లో మిమ్మల్ని సంప్రదించి, మీ పూజా విధానాన్ని తెలుసుకుని, శుభ ముహూర్తాన్ని పరిశీలించి, మీ తేదీకి అనుభవజ్ఞుడైన వైదిక ఆచార్యుడిని కేటాయిస్తారు.",
+        faqA1: "బుకింగ్ చేయడం చాలా సులభం. మా ఆన్‌లైన్ విచారణ ఫారమ్‌ను పంపండి లేదా +91 97134 86455 నంబర్‌కు కాల్ చేయండి లేదా WhatsApp చేయండి. మా సీనియర్ కోఆర్డినేటర్ 15 నిమిషాల్లో మిమ్మల్ని సంప్రదించి, మీ పూజా విధానాన్ని తెలుసుకుని, శుభ ముహూర్తాన్ని పరిశీలించి, మీ తేదీకి అనుభవజ్ఞుడైన వైదిక ఆచార్యుడిని కేటాయిస్తారు.",
 
         faqQ2: "మీ పూజా ప్యాకేజీలలో 100% స్వచ్ఛమైన వైదిక పూజా సామగ్రి ఉంటుందా?",
         faqA2: "అవును. మా పూజా ప్యాకేజీలలో స్వచ్ఛమైన హవన సమిధలు, దేశీ ఆవు నెయ్యి, పవిత్ర గంగాజలం, రోలీ, తాజా పూలు, మామిడి ఆకులు, వక్కలు, కొబ్బరికాయలు మరియు పూజకు అవసరమైన ఇతర సామగ్రి ఉంటాయి. మీరు మార్కెట్‌లో వెతికి కొనాల్సిన అవసరం లేదు.",
@@ -392,6 +446,24 @@ const translations = {
         faqTitle: "সাধারণ জিজ্ঞাসিত প্রশ্ন",
         faqSubtitle: "আমাদের পূজা পরিষেবা সম্পর্কে সাধারণ প্রশ্নগুলির উত্তর জানুন।",
 
+        serviceNamkaranTitle: "নামকরণ সংস্কার",
+        serviceNamkaranDesc: "নবজাত শিশুর শুভ নামকরণ এবং ঈশ্বরের আশীর্বাদ লাভের জন্য ঐতিহ্যবাহী বৈদিক নামকরণ অনুষ্ঠান।",
+
+        selectPujaPlaceholder: "বৈদিক পূজা নির্বাচন করুন...",
+
+        pujaGriha: "গৃহ প্রবেশ পূজা",
+        pujaSatyanarayan: "সত্যনারায়ণ কথা",
+        pujaVastu: "বাস্তু শান্তি পূজা",
+        pujaRudrabhishek: "মহা রুদ্রাভিষেক",
+        pujaShiv: "শিব পূজা",
+        pujaVivah: "বিবাহ সংস্কার",
+        pujaHavan: "হবন",
+        pujaMrityunjaya: "মহামৃত্যুঞ্জয় জপ",
+        pujaGanesh: "শ্রী গণেশ পূজা",
+        pujaOffice: "অফিস ও ব্যবসা উদ্বোধন পূজা",
+        pujaNamkaran: "নামকরণ সংস্কার",
+        pujaOther: "অন্যান্য পূজা",
+
         serviceMrityunjayaTitle: "মহামৃত্যুঞ্জয় জপ",
         serviceMrityunjayaDesc: "শান্তি ও মঙ্গল কামনায় ঐতিহ্যবাহী মহামৃত্যুঞ্জয় মন্ত্র জপ এবং বৈদিক আচার।",
 
@@ -405,7 +477,7 @@ const translations = {
         serviceOfficePujaDesc: "নতুন অফিস বা ব্যবসার শুভ সূচনার জন্য বৈদিক পূজা।",
 
         faqQ1: "আমি কীভাবে উত্তর ভারতীয় হিন্দি পণ্ডিত জিকে বুক করব এবং কত তাড়াতাড়ি বুকিং নিশ্চিত হবে?",
-        faqA1: "বুকিং করা খুবই সহজ। আমাদের অনলাইন অনুসন্ধান ফর্ম জমা দিন অথবা সরাসরি +91 91830 89880 নম্বরে কল বা WhatsApp করুন। আমাদের সিনিয়র কো-অর্ডিনেটর ১৫ মিনিটের মধ্যে আপনার সঙ্গে যোগাযোগ করবেন, আপনার পূজার বিধি বুঝবেন, শুভ মুহূর্ত যাচাই করবেন এবং নির্দিষ্ট তারিখের জন্য অভিজ্ঞ বৈদিক আচার্য নিয়োগ করবেন।",
+        faqA1: "বুকিং করা খুবই সহজ। আমাদের অনলাইন অনুসন্ধান ফর্ম জমা দিন অথবা সরাসরি +91 97134 86455 নম্বরে কল বা WhatsApp করুন। আমাদের সিনিয়র কো-অর্ডিনেটর ১৫ মিনিটের মধ্যে আপনার সঙ্গে যোগাযোগ করবেন, আপনার পূজার বিধি বুঝবেন, শুভ মুহূর্ত যাচাই করবেন এবং নির্দিষ্ট তারিখের জন্য অভিজ্ঞ বৈদিক আচার্য নিয়োগ করবেন।",
 
         faqQ2: "আপনাদের পূজার প্যাকেজে কি ১০০% বিশুদ্ধ বৈদিক পূজার সামগ্রী অন্তর্ভুক্ত থাকে?",
         faqA2: "হ্যাঁ। আমাদের পূজার প্যাকেজে বিশুদ্ধ হवन সমিধা, দেশি গরুর ঘি, পবিত্র গঙ্গাজল, রোলি, তাজা ফুল, আমপাতা, সুপারি, নারকেল এবং পূজার প্রয়োজনীয় সামগ্রী অন্তর্ভুক্ত থাকে। আপনাকে বাজারে গিয়ে এসব সামগ্রী খুঁজে কিনতে হবে না।",
