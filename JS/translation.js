@@ -69,6 +69,17 @@ const translations = {
         footerPandits: "Our Pandits",
         footerCoverage: "Coverage Areas",
         bookPuja: "Book Puja",
+        serviceMrityunjayaTitle: "Maha Mrityunjaya Jap",
+        serviceMrityunjayaDesc: "Traditional Maha Mrityunjaya mantra chanting and Vedic rituals for peace and well-being.",
+
+        serviceGaneshTitle: "Shri Ganesha Puja",
+        serviceGaneshDesc: "Perform traditional Ganesh Puja to seek blessings for success and prosperity.",
+
+        serviceHavanTitle: "Havan",
+        serviceHavanDesc: "Traditional havan and Vedic fire ceremonies for peace, prosperity and purification.",
+
+        serviceOfficePujaTitle: "Office & Business Inauguration Puja",
+        serviceOfficePujaDesc: "Perform Vedic puja for the auspicious beginning of a new office or business.",
 
         faqEyebrow: "HELP & INFORMATION",
         faqTitle: "Frequently Asked Questions",
@@ -164,6 +175,17 @@ const translations = {
         footerPandits: "हमारे पंडित जी",
         footerCoverage: "सेवा क्षेत्र",
         bookPuja: "पूजा बुक करें",
+        serviceMrityunjayaTitle: "महामृत्युंजय जाप",
+        serviceMrityunjayaDesc: "शांति और सुख-समृद्धि के लिए पारंपरिक महामृत्युंजय मंत्र जाप और वैदिक अनुष्ठान।",
+
+        serviceGaneshTitle: "श्री गणेश पूजा",
+        serviceGaneshDesc: "सफलता और समृद्धि का आशीर्वाद पाने के लिए पारंपरिक गणेश पूजा।",
+
+        serviceHavanTitle: "हवन",
+        serviceHavanDesc: "शांति, समृद्धि और शुद्धिकरण के लिए पारंपरिक हवन एवं वैदिक अग्नि अनुष्ठान।",
+
+        serviceOfficePujaTitle: "ऑफिस एवं व्यापार उद्घाटन पूजा",
+        serviceOfficePujaDesc: "नए ऑफिस या व्यवसाय की शुभ शुरुआत के लिए वैदिक पूजा।",
 
         faqEyebrow: "सहायता और जानकारी",
         faqTitle: "अक्सर पूछे जाने वाले प्रश्न",
@@ -232,6 +254,17 @@ const translations = {
         aboutDescription: "హైదరాబాద్ మరియు సికింద్రాబాద్‌లో మీ మతపరమైన కార్యక్రమాల కోసం అనుభవజ్ఞులైన ఉత్తర భారతీయ హిందీ పండితులను అందిస్తాము.",
         tradition: "భక్తితో కూడిన సంప్రదాయం",
         aboutHighlight: "వేద ఆచారాలు • హిందీ పండిట్ • పూజా సేవలు",
+        serviceMrityunjayaTitle: "మహా మృత్యుంజయ జపం",
+        serviceMrityunjayaDesc: "శాంతి మరియు శ్రేయస్సు కోసం సంప్రదాయ మహా మృత్యుంజయ మంత్ర జపం మరియు వైదిక క్రతువులు.",
+
+        serviceGaneshTitle: "శ్రీ గణేశ పూజ",
+        serviceGaneshDesc: "విజయం మరియు శ్రేయస్సు కోసం శ్రీ గణేశుని సంప్రదాయ పూజ.",
+
+        serviceHavanTitle: "హవనం",
+        serviceHavanDesc: "శాంతి, శ్రేయస్సు మరియు పవిత్రత కోసం సంప్రదాయ హవనం మరియు వైదిక అగ్ని క్రతువులు.",
+
+        serviceOfficePujaTitle: "కార్యాలయం & వ్యాపార ప్రారంభ పూజ",
+        serviceOfficePujaDesc: "కొత్త కార్యాలయం లేదా వ్యాపారాన్ని శుభప్రదంగా ప్రారంభించడానికి వైదిక పూజ.",
 
         serviceGrihaTitle: "గృహ ప్రవేశ పూజ",
         serviceGrihaDesc: "కొత్త ఇంటి కోసం వాస్తు శాంతి మరియు సంప్రదాయ పూజ.",
@@ -358,6 +391,18 @@ const translations = {
         faqEyebrow: "সহায়তা ও তথ্য",
         faqTitle: "সাধারণ জিজ্ঞাসিত প্রশ্ন",
         faqSubtitle: "আমাদের পূজা পরিষেবা সম্পর্কে সাধারণ প্রশ্নগুলির উত্তর জানুন।",
+
+        serviceMrityunjayaTitle: "মহামৃত্যুঞ্জয় জপ",
+        serviceMrityunjayaDesc: "শান্তি ও মঙ্গল কামনায় ঐতিহ্যবাহী মহামৃত্যুঞ্জয় মন্ত্র জপ এবং বৈদিক আচার।",
+
+        serviceGaneshTitle: "শ্রী গণেশ পূজা",
+        serviceGaneshDesc: "সাফল্য ও সমৃদ্ধির আশীর্বাদ লাভের জন্য ঐতিহ্যবাহী গণেশ পূজা।",
+
+        serviceHavanTitle: "হবন",
+        serviceHavanDesc: "শান্তি, সমৃদ্ধি ও পবিত্রতার জন্য ঐতিহ্যবাহী হবন এবং বৈদিক অগ্নি অনুষ্ঠান।",
+
+        serviceOfficePujaTitle: "অফিস ও ব্যবসা উদ্বোধন পূজা",
+        serviceOfficePujaDesc: "নতুন অফিস বা ব্যবসার শুভ সূচনার জন্য বৈদিক পূজা।",
 
         faqQ1: "আমি কীভাবে উত্তর ভারতীয় হিন্দি পণ্ডিত জিকে বুক করব এবং কত তাড়াতাড়ি বুকিং নিশ্চিত হবে?",
         faqA1: "বুকিং করা খুবই সহজ। আমাদের অনলাইন অনুসন্ধান ফর্ম জমা দিন অথবা সরাসরি +91 91830 89880 নম্বরে কল বা WhatsApp করুন। আমাদের সিনিয়র কো-অর্ডিনেটর ১৫ মিনিটের মধ্যে আপনার সঙ্গে যোগাযোগ করবেন, আপনার পূজার বিধি বুঝবেন, শুভ মুহূর্ত যাচাই করবেন এবং নির্দিষ্ট তারিখের জন্য অভিজ্ঞ বৈদিক আচার্য নিয়োগ করবেন।",
