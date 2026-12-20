@@ -72,38 +72,73 @@ document.addEventListener("click", function (event) {
 // PUJA BOOKING FORM
 // ===============================
 
-const bookingForm = document.getElementById("bookingForm");
+// const bookingForm = document.getElementById("bookingForm");
 
-bookingForm.addEventListener("submit", function (event) {
-    event.preventDefault();
+// bookingForm.addEventListener("submit", function (event) {
+//     event.preventDefault();
 
-    const name = document.getElementById("name").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const location = document.getElementById("location").value.trim();
-    const puja = document.getElementById("puja").value;
+//     const name = document.getElementById("name").value.trim();
+//     const phone = document.getElementById("phone").value.trim();
+//     const location = document.getElementById("location").value.trim();
+//     const puja = document.getElementById("puja").value;
 
-    if (!/^[0-9]{10}$/.test(phone)) {
-        alert("Please enter a valid 10 digit mobile number.");
-        return;
-    }
+//     if (!/^[0-9]{10}$/.test(phone)) {
+//         alert("Please enter a valid 10 digit mobile number.");
+//         return;
+//     }
 
-    const message =
-        "Namaste, I want to book a Puja.%0A%0A" +
-        "Name: " + encodeURIComponent(name) + "%0A" +
-        "Phone: " + encodeURIComponent(phone) + "%0A" +
-        "Location: " + encodeURIComponent(location) + "%0A" +
-        "Puja: " + encodeURIComponent(puja);
+//     const message =
+//         "Namaste, I want to book a Puja.%0A%0A" +
+//         "Name: " + encodeURIComponent(name) + "%0A" +
+//         "Phone: " + encodeURIComponent(phone) + "%0A" +
+//         "Location: " + encodeURIComponent(location) + "%0A" +
+//         "Puja: " + encodeURIComponent(puja);
 
-    const whatsappNumber = "917067205017";
+//     const whatsappNumber = "919713486455";
 
-    const whatsappURL =
-        "https://wa.me/" + whatsappNumber + "?text=" + message;
+//     const whatsappURL =
+//         "https://wa.me/" + whatsappNumber + "?text=" + message;
 
-    window.open(whatsappURL, "_blank");
-});
+//     window.open(whatsappURL, "_blank");
+// });
 
 
 // FAQ ACCORDION
+
+const bookingForm = document.getElementById("bookingForm");
+
+if (bookingForm) {
+    bookingForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("name")?.value.trim() || "";
+        const phone = document.getElementById("phone")?.value.trim() || "";
+        const location = document.getElementById("location")?.value.trim() || "";
+        const puja = document.getElementById("puja")?.value.trim() || "";
+        // Agar form me date ya message field hai, to unki exact ID yahan add karein:
+        const date = document.getElementById("date")?.value.trim() || "";
+        const notes = document.getElementById("message")?.value.trim() || "";
+
+        if (!/^[0-9]{10}$/.test(phone)) {
+            alert("Please enter a valid 10 digit mobile number.");
+            return;
+        }
+
+        let text = `Namaste, I want to book a Puja.\n\n`;
+        text += `Name: ${name}\n`;
+        text += `Phone: ${phone}\n`;
+        text += `Location: ${location}\n`;
+        text += `Puja: ${puja}\n`;
+        if (date) text += `Date: ${date}\n`;
+        if (notes) text += `Message: ${notes}\n`;
+
+        const whatsappNumber = "917067205017";
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+        window.open(whatsappURL, "_blank");
+    });
+}
+
 document.querySelectorAll(".faq-question").forEach(button => {
     button.addEventListener("click", function () {
         const currentItem = this.closest(".faq-item");
