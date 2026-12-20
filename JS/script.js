@@ -111,26 +111,36 @@ if (bookingForm) {
     bookingForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        const name = document.getElementById("name")?.value.trim() || "";
-        const phone = document.getElementById("phone")?.value.trim() || "";
-        const location = document.getElementById("location")?.value.trim() || "";
-        const puja = document.getElementById("puja")?.value.trim() || "";
-        // Agar form me date ya message field hai, to unki exact ID yahan add karein:
-        const date = document.getElementById("date")?.value.trim() || "";
-        const notes = document.getElementById("message")?.value.trim() || "";
+        const name = bookingForm.querySelector("#name")?.value.trim() || "";
+        const phone = bookingForm.querySelector("#phone")?.value.trim() || "";
+        const location = bookingForm.querySelector("#location")?.value.trim() || "";
+        const rawDate = bookingForm.querySelector("#date")?.value.trim() || "";
+        const puja = bookingForm.querySelector("#puja")?.value.trim() || "";
 
         if (!/^[0-9]{10}$/.test(phone)) {
             alert("Please enter a valid 10 digit mobile number.");
             return;
         }
 
-        let text = `Namaste, I want to book a Puja.\n\n`;
-        text += `Name: ${name}\n`;
-        text += `Phone: ${phone}\n`;
-        text += `Location: ${location}\n`;
-        text += `Puja: ${puja}\n`;
-        if (date) text += `Date: ${date}\n`;
-        if (notes) text += `Message: ${notes}\n`;
+        if (!rawDate) {
+            alert("Please select a preferred date.");
+            return;
+        }
+
+        // 2026-12-25 ko 25-12-2026 format me convert karein
+        const dateParts = rawDate.split("-");
+        const formattedDate =
+            dateParts.length === 3
+                ? `${dateParts[2]}-${dateParts[1]}-${dateParts[0]}`
+                : rawDate;
+
+        const text =
+            "Namaste, I want to book a Puja.\n\n" +
+            `Name: ${name}\n` +
+            `Phone: ${phone}\n` +
+            `Location: ${location}\n` +
+            `Date: ${formattedDate}\n` +
+            `Puja: ${puja}`;
 
         const whatsappNumber = "917067205017";
         const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
